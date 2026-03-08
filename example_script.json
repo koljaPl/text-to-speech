@@ -1,0 +1,37 @@
+[
+  {
+    "lang": "ru",
+    "speaker": "host",
+    "text": "Привет! Добро пожаловать в подкаст «Алгоритмы за 10 минут». Сегодня — быстрая сортировка. Тот самый алгоритм, который используется в стандартных библиотеках практически каждого языка программирования."
+  },
+  {
+    "lang": "en",
+    "speaker": "host",
+    "text": "Quick Sort is a divide-and-conquer algorithm invented by Tony Hoare in 1959. It works by selecting a pivot element and partitioning the array into two sub-arrays: elements less than the pivot, and elements greater than the pivot."
+  },
+  {
+    "lang": "ru",
+    "speaker": "host",
+    "text": "Средняя сложность алгоритма — О от н логарифм н. В худшем случае, когда пивот всегда крайний элемент уже отсортированного массива, сложность падает до О от н в квадрате. Именно поэтому важен выбор пивота."
+  },
+  {
+    "lang": "en",
+    "speaker": "host",
+    "text": "The most common pivot strategies are: first element, last element, random element, and median-of-three. The random pivot strategy gives expected O of n log n performance with very high probability, making it the preferred choice in practice."
+  },
+  {
+    "lang": "ru",
+    "speaker": "host",
+    "text": "Ключевое преимущество быстрой сортировки — она работает на месте, без дополнительной памяти. В отличие от сортировки слиянием, которой нужна линейная память. Это делает Quick Sort предпочтительным выбором для больших массивов в памяти."
+  },
+  {
+    "lang": "en",
+    "speaker": "host",
+    "text": "In Python, the built-in sort uses Timsort, which is actually a hybrid of Merge Sort and Insertion Sort. But C plus plus's STL sort is typically an Introsort — a hybrid of Quick Sort, Heap Sort, and Insertion Sort. Smart stuff."
+  },
+  {
+    "lang": "ru",
+    "speaker": "host",
+    "text": "На следующей неделе разберём кучу — Heap Sort и приоритетные очереди. Это один из самых мощных инструментов для задач на графах. Подписывайтесь и до встречи!"
+  }
+]
