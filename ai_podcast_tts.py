@@ -100,7 +100,15 @@ class AlgoPodcastTTS:
     # ── Список встроенных голосов ──────────────────
     def list_builtin_speakers(self) -> list[str]:
         if self._speakers_cache is None:
-            self._speakers_cache = self.tts.speakers or []
+            try:
+                # Новый API (TTS >= 0.22)
+                mgr = self.tts.synthesizer.tts_model.speaker_manager
+                self._speakers_cache = list(mgr.name_to_id.keys())
+            except AttributeError:
+                try:
+                    self._speakers_cache = list(self.tts.synthesizer.tts_model.speaker_manager.speakers.keys())
+                except AttributeError:
+                    self._speakers_cache = []
         return self._speakers_cache
 
     # ── Синтез одного сегмента ─────────────────────
