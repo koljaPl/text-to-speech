@@ -1,3 +1,4 @@
 TTS
 pydub
 ffmpeg
+langdetect
